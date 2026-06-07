@@ -1,0 +1,5 @@
+package com.klu.demo.model;
+
+public class User {
+
+}

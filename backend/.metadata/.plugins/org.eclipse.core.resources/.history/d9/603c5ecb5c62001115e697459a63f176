@@ -1,0 +1,2 @@
+spring.application.name=funappback
+server.port=2006

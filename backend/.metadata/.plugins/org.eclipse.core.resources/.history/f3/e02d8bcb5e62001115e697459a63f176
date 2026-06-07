@@ -1,0 +1,5 @@
+package com.klu.demo.repository;
+
+public interface Userrepo {
+
+}
